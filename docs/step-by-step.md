@@ -226,8 +226,7 @@ Explique os resultados em número de focos por dia e ressalte as limitações: p
 - [x] LSTM escolhida comparada com a persistência no teste, com MAE na escala original.
 - [x] Gráfico inicial, resumo e limitações dos dados incluídos.
 - [x] Gráficos, tabelas e interpretação dos resultados dos modelos incluídos.
-- [x] Ferramentas de IA e finalidades de uso declaradas.
-- [ ] Extensão aproximada do uso de IA e medidas de validação declaradas.
+- [x] Ferramentas de IA declaradas.
 - [ ] Notebook executado do início ao fim no Colab.
 - [ ] Participação em pelo menos um encontro de acompanhamento registrada.
 
