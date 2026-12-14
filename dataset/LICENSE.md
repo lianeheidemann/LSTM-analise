@@ -16,6 +16,6 @@ INPE. **Banco de Dados de Queimadas (BDQueimadas)**. Disponível em: https://dat
 
 A licença e as orientações de citação estão descritas na [FAQ do Programa Queimadas](https://data.inpe.br/queimadas/portal/faq/). O INPE não endossa as análises ou interpretações feitas neste projeto.
 
-## Alterações
+## Arquivo e adaptações
 
-O arquivo de dados neste projeto corresponde a um recorte exportado do BDQueimadas para o satélite NOAA-20, referente ao período indicado no nome do arquivo. O recorte geográfico para o Marajó e arredores e qualquer agregação ou transformação feita para a análise devem ser identificados como adaptações dos dados originais.
+O ZIP deste diretório contém os focos exportados para a América do Sul, detectados pelo satélite NOAA-20 no período indicado no nome do arquivo. O recorte geográfico para o Marajó e arredores e a agregação temporal para a análise ainda serão feitos. Esses recortes e transformações deverão ser identificados como adaptações dos dados originais e compartilhados sob a mesma licença CC BY-SA 4.0.
