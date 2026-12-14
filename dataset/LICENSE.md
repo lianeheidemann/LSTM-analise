@@ -18,4 +18,4 @@ A licença e as orientações de citação estão descritas na [FAQ do Programa 
 
 ## Arquivo e adaptações
 
-O ZIP deste diretório contém os focos exportados para a América do Sul, detectados pelo satélite NOAA-20 no período indicado no nome do arquivo. O recorte geográfico para o Marajó e arredores e a agregação temporal para a análise ainda serão feitos. Esses recortes e transformações deverão ser identificados como adaptações dos dados originais e compartilhados sob a mesma licença CC BY-SA 4.0.
+O ZIP deste diretório contém os focos exportados para a América do Sul, detectados pelo satélite NOAA-20 no período indicado no nome do arquivo. O ZIP não foi modificado. O recorte geográfico para os 16 municípios do Marajó e a contagem diária de focos são feitos no notebook `lstm_focos_marajo.ipynb`. Esses recortes e transformações deverão ser identificados como adaptações dos dados originais e compartilhados sob a mesma licença CC BY-SA 4.0.
