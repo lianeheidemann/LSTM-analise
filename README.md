@@ -16,11 +16,11 @@ A pergunta é: uma LSTM com histórico de 30 dias erra menos do que uma com hist
 
 ## Andamento
 
-O projeto está em desenvolvimento. As LSTMs já foram treinadas e avaliadas. Faltam os gráficos finais e a conclusão.
+As 10 etapas estão implementadas, da apresentação à conclusão. Os itens que ainda precisam ser conferidos antes da entrega estão no [checklist do roteiro](docs/step-by-step.md#checklist-final).
 
 | Etapa | Situação |
 |---|---|
-| 1. Apresentação e declaração de uso de IA | 🟡 Parcial |
+| 1. Apresentação e declaração de uso de IA | ✅ Implementada |
 | 2. Configuração do ambiente e carregamento dos dados | ✅ Implementada |
 | 3. Inspeção e filtragem dos dados | ✅ Implementada |
 | 4. Construção da série diária | ✅ Implementada |
@@ -29,10 +29,9 @@ O projeto está em desenvolvimento. As LSTMs já foram treinadas e avaliadas. Fa
 | 7. Escalonamento e criação das janelas | ✅ Implementada |
 | 8. Treinamento e escolha entre as duas LSTMs | ✅ Implementada |
 | 9. Comparação com a persistência | ✅ Implementada |
-| 10. Resultados e conclusão | ⬜ Pendente |
+| 10. Resultados e conclusão | ✅ Implementada |
 
-- **Etapa 1:** a apresentação está pronta. Na declaração de IA, faltam a extensão aproximada do uso e as medidas de validação.
-- **Etapas 2 a 9:** foram executadas sem erros no Python 3.11.9. O envio do ZIP no Google Colab ainda não foi testado.
+O notebook foi executado do início ao fim, sem erros, no Python 3.11.9. O envio do ZIP no Google Colab ainda não foi testado.
 
 O [roteiro de implementação](docs/step-by-step.md) detalha cada etapa.
 
@@ -52,7 +51,8 @@ O arquivo [`lstm_focos_marajo.ipynb`](lstm_focos_marajo.ipynb):
 - divide as datas-alvo em treino (225 dias), validação (37) e teste (73), em ordem cronológica;
 - aplica `log1p` e escalonamento ajustado só no treino e cria as janelas de 7 e 30 dias;
 - treina uma LSTM para cada janela e escolhe a de menor MAE na validação;
-- compara a LSTM escolhida com a persistência no teste.
+- compara a LSTM escolhida com a persistência no teste;
+- apresenta as tabelas finais, o gráfico do teste, a conclusão e as limitações.
 
 ## Resultados
 

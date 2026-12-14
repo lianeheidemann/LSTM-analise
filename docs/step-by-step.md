@@ -6,11 +6,11 @@ O notebook do trabalho é o [`lstm_focos_marajo.ipynb`](../lstm_focos_marajo.ipy
 
 ## Andamento
 
-**Legenda:** ✅ implementada · 🟡 parcial · ⬜ pendente
+**Legenda:** ✅ implementada
 
 | Etapa | Situação |
 |---|---|
-| 1. Apresentação e declaração de uso de IA | 🟡 Parcial |
+| 1. Apresentação e declaração de uso de IA | ✅ Implementada |
 | 2. Configuração do ambiente e carregamento dos dados | ✅ Implementada |
 | 3. Inspeção e filtragem dos dados | ✅ Implementada |
 | 4. Construção da série diária | ✅ Implementada |
@@ -19,7 +19,7 @@ O notebook do trabalho é o [`lstm_focos_marajo.ipynb`](../lstm_focos_marajo.ipy
 | 7. Escalonamento e criação das janelas | ✅ Implementada |
 | 8. Treinamento e escolha entre as duas LSTMs | ✅ Implementada |
 | 9. Comparação com a persistência | ✅ Implementada |
-| 10. Resultados e conclusão | ⬜ Pendente |
+| 10. Resultados e conclusão | ✅ Implementada |
 
 ## Definição do problema
 
@@ -36,7 +36,7 @@ Os registros são detecções de focos pelo satélite; não correspondem a uma c
 
 ### 1. Apresentação e declaração de uso de IA
 
-**Situação:** 🟡 Parcial. A apresentação está pronta. Na declaração de IA, faltam a extensão aproximada do uso e as medidas de validação.
+**Situação:** ✅ Implementada.
 
 Comece com título, integrantes, pergunta do trabalho, fonte dos dados, variável-alvo e frequência. A lauda pede uma declaração explícita de uso de IA generativa: informe a ferramenta, a finalidade, a extensão aproximada da contribuição e como as informações foram conferidas. Registre apenas o que de fato ocorreu; por exemplo, ajuste o texto se a IA também ajudar a escrever ou revisar código.
 
@@ -192,7 +192,7 @@ A referência sazonal é opcional na lauda. Com apenas cerca de um ano de dados,
 
 ### 10. Mostrar resultados e concluir
 
-**Situação:** ⬜ Pendente.
+**Situação:** ✅ Implementada e testada no Python 3.11.9.
 
 Inclua no final do notebook:
 
@@ -202,6 +202,13 @@ Inclua no final do notebook:
 - conclusão dizendo se a janela maior ajudou na validação e como a LSTM se comparou à persistência.
 
 Explique os resultados em número de focos por dia e ressalte as limitações: período curto, uso de um único satélite e diferença entre foco detectado e incêndio real.
+
+**O que foi feito:**
+
+- as tabelas de MAE da validação e do teste aparecem juntas no final;
+- o gráfico do teste mostra os valores reais, a LSTM e a persistência, com o MAE de cada método na legenda;
+- a conclusão responde às duas perguntas da lauda: a janela de 30 dias foi melhor na comparação principal, mas sem vantagem firme, e a LSTM ficou atrás da persistência no teste;
+- as limitações e um próximo passo, usar dados de vários anos, estão no texto.
 
 ## Checklist final
 
@@ -218,7 +225,7 @@ Explique os resultados em número de focos por dia e ressalte as limitações: p
 - [x] LSTM escolhida pela validação.
 - [x] LSTM escolhida comparada com a persistência no teste, com MAE na escala original.
 - [x] Gráfico inicial, resumo e limitações dos dados incluídos.
-- [ ] Gráficos, tabelas e interpretação dos resultados dos modelos incluídos.
+- [x] Gráficos, tabelas e interpretação dos resultados dos modelos incluídos.
 - [x] Ferramentas de IA e finalidades de uso declaradas.
 - [ ] Extensão aproximada do uso de IA e medidas de validação declaradas.
 - [ ] Notebook executado do início ao fim no Colab.
